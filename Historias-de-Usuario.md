@@ -9,7 +9,7 @@
 
 2. Yo como usuario quiero tener dos que existan dos modos de listado de películas: paginación tradicional y scroll infinito.
 
-3. Yo como usuario quiero que ambos modos tengan tamaño fijo dependiendo del zoom.
+3. Yo como usuario quiero que ambos modos tengan tamaño dependiendo del zoom.
 
 4. Yo como usuario quiero que se calcule dinámicamente la cantidad de tarjetas que se puede ver dependiendo del tamaño de la ventana y del tamaño de las tarjetas.
 
