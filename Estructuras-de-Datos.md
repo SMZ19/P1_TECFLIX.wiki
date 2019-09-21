@@ -1,8 +1,6 @@
 **Estructuras de Datos desarrolladas**
 
-Array:
-
-Se utilizó esta estructura de datos para almacenar objetos películas y objetos páginas, esto es de mucha utilidad para el modo de paginación ya que en memoria solo se debe tener tres objetos paginas por lo que podemos asignarle el tamaño del array de 3, y en el caso de las películas tiene un tamaño de 27 películas.
 
 Lista Enlazada Simple:
 
+Se utilizó esta estructura para almacenar los objetos páginas y los objetos página ya que la lista ofrece gran facilidad para la inserción y eliminación, y en este caso, es de extrema importancia esta característica ya que esto nos permitirá que al estar cambiando referencias cuando se toque el botón siguiente o anterior se elimine el último valor o el primer valor.
